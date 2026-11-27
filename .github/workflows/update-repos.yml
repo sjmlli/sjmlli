@@ -1,0 +1,56 @@
+name: Update Latest Repositories
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch: 
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest repos & update README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const username = 'sjmlli';
+            const { data: repos } = await github.rest.repos.listForUser({
+              username,
+              sort: 'updated',
+              per_page: 6
+            });
+            
+            const filtered = repos
+              .filter(r => !r.fork && r.name !== username)
+              .slice(0, 5);
+              
+            const list = filtered.map(r => {
+              const desc = r.description ? ` — ${r.description}` : '';
+              const lang = r.language ? ` \`[${r.language}]\`` : '';
+              return `- **[${r.name}](${r.html_url})**${lang}${desc}`;
+            }).join('\n');
+
+            let readme = fs.readFileSync('README.md', 'utf8');
+            const regex = /<!--START_SECTION:repos-->[\s\S]*?<!--END_SECTION:repos-->/;
+            readme = readme.replace(
+              regex,
+              `<!--START_SECTION:repos-->\n${list}\n<!--END_SECTION:repos-->`
+            );
+            fs.writeFileSync('README.md', readme);
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: auto-update latest repositories"
+          git push
