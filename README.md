@@ -25,6 +25,11 @@ I'm a **Computer Science Student** and **Teaching Assistant** (Artificial Intell
 ### 🔄 Latest Repositories
 
 <!--START_SECTION:repos-->
+- **[perf-eval](https://github.com/sjmlli/perf-eval)** `[HTML]`
+- **[AI-Guardian](https://github.com/sjmlli/AI-Guardian)** `[Python]`
+- **[cpu_scheduler](https://github.com/sjmlli/cpu_scheduler)** `[Python]`
+- **[alfs-work](https://github.com/sjmlli/alfs-work)** `[C]`
+- **[KPI-Review](https://github.com/sjmlli/KPI-Review)** `[TypeScript]`
 <!--END_SECTION:repos-->
 
 ---
