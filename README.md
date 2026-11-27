@@ -3,8 +3,11 @@
 </div>
 
 ### Hi, I'm Soheil Jafari 👋
+I’m a **Computer Science Student** and **Teaching Assistant** (Artificial Intelligence & Software Design) driven by the intersection of intelligent algorithms and low-level systems 🚀:
 
-I'm a **Computer Science Student** and **Teaching Assistant** (Artificial Intelligence & Software Design) passionate about **AI**, **Computer Vision**, and **Autonomous Agents**. I love diving deep into **Operating Systems**, living inside the **Linux terminal**, exploring emerging technologies, and learning **Cybersecurity, Defensive Security & Malware Analysis**, alongside **Quantitative Finance**. Currently learning **Rust 🦀** and working on multi-objective Deep Reinforcement Learning schedulers.
+- 🧠 **AI & Research:** Designing **Autonomous AI Agents**, exploring **Computer Vision**, and building multi-objective Deep Reinforcement Learning schedulers for distributed workflows.
+- 🐧 **Systems & Arch Linux:** Daily-driving **Arch Linux**, living inside the terminal, digging into **OS internals**, and exploring **Defensive Security & Malware Analysis** 🛡️.
+- 💹 **Next Frontier:** Sharpening my low-level programming skills with **Rust 🦀** and diving into **Quantitative Finance** & algorithmic markets.
 
 <div align="center">
   <a href="https://git.io/typing-svg">
