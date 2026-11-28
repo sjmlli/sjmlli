@@ -28,11 +28,11 @@ I’m a **Computer Science Student** and **Teaching Assistant** (Artificial Inte
 ### 🔄 Latest Repositories
 
 <!--START_SECTION:repos-->
+- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
+- **[KPI-Review](https://github.com/sjmlli/KPI-Review)** `[TypeScript]` — Full-Stack Enterprise HRMS & KPI Performance Evaluation Platform built with Django REST Framework, React (TypeScript), PostgreSQL, and Docker.
+- **[alfs-work](https://github.com/sjmlli/alfs-work)** `[C]` — ALFS: Completely Fair Scheduler (CFS) style CPU scheduler implemented in C with nice priority weights, CPU affinity, cgroup bandwidth quotas, and trace-based evaluation.
 - **[cpu_scheduler](https://github.com/sjmlli/cpu_scheduler)** `[Python]` — Interactive CPU Scheduling Visualizer with a Python backend, web frontend, and Docker support for simulating and analyzing OS scheduling algorithms.
 - **[AI-Guardian](https://github.com/sjmlli/AI-Guardian)** `[Python]` — Real-time computer vision pipeline using YOLOv8 and ByteTrack to analyze study focus behavior and detect spatial intrusions with a custom OpenCV HUD.
-- **[perf-eval](https://github.com/sjmlli/perf-eval)** `[HTML]` — Full-stack employee Performance Evaluation System featuring customizable KPIs, role-based templates, and interactive analytics.
-- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
-- **[alfs-work](https://github.com/sjmlli/alfs-work)** `[C]`
 <!--END_SECTION:repos-->
 
 ---
