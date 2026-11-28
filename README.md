@@ -28,11 +28,11 @@ I’m a **Computer Science Student** and **Teaching Assistant** (Artificial Inte
 ### 🔄 Latest Repositories
 
 <!--START_SECTION:repos-->
-- **[TSPTW-Solver](https://github.com/sjmlli/TSPTW-Solver)** `[Python]`
-- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
+- **[perf-eval](https://github.com/sjmlli/perf-eval)** `[HTML]` — Full-stack employee Performance Evaluation System featuring customizable KPIs, role-based templates, and interactive analytics.
 - **[KPI-Review](https://github.com/sjmlli/KPI-Review)** `[TypeScript]` — Full-Stack Enterprise HRMS & KPI Performance Evaluation Platform built with Django REST Framework, React (TypeScript), PostgreSQL, and Docker.
+- **[TSPTW-Solver](https://github.com/sjmlli/TSPTW-Solver)** `[Python]` — Hybrid CSP & Metaheuristic Solver for the Traveling Salesman Problem with Time Windows (TSPTW) featuring Forward Checking, MRV, Simulated Annealing, and LNS.
+- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
 - **[alfs-work](https://github.com/sjmlli/alfs-work)** `[C]` — ALFS: Completely Fair Scheduler (CFS) style CPU scheduler implemented in C with nice priority weights, CPU affinity, cgroup bandwidth quotas, and trace-based evaluation.
-- **[cpu_scheduler](https://github.com/sjmlli/cpu_scheduler)** `[Python]` — Interactive CPU Scheduling Visualizer with a Python backend, web frontend, and Docker support for simulating and analyzing OS scheduling algorithms.
 <!--END_SECTION:repos-->
 
 ---
