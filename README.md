@@ -28,11 +28,11 @@ I’m a **Computer Science Student** and **Teaching Assistant** (Artificial Inte
 ### 🔄 Latest Repositories
 
 <!--START_SECTION:repos-->
+- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
 - **[redos-shield](https://github.com/sjmlli/redos-shield)** `[TypeScript]` — Rust/WASM-powered static analysis tool & DFA compiler for detecting ReDoS vulnerabilities.
 - **[perf-eval](https://github.com/sjmlli/perf-eval)** `[HTML]` — Full-stack employee Performance Evaluation System featuring customizable KPIs, role-based templates, and interactive analytics.
 - **[KPI-Review](https://github.com/sjmlli/KPI-Review)** `[TypeScript]` — Full-Stack Enterprise HRMS & KPI Performance Evaluation Platform built with Django REST Framework, React (TypeScript), PostgreSQL, and Docker.
 - **[TSPTW-Solver](https://github.com/sjmlli/TSPTW-Solver)** `[Python]` — Hybrid CSP & Metaheuristic Solver for the Traveling Salesman Problem with Time Windows (TSPTW) featuring Forward Checking, MRV, Simulated Annealing, and LNS.
-- **[FA-AMORL](https://github.com/sjmlli/FA-AMORL)** `[Python]` — Future-Aware Adaptive Multi-Objective Reinforcement Learning (FA-AMORL) for Complete-Action DAG Workflow Scheduling in Fog-Cloud Systems
 <!--END_SECTION:repos-->
 
 ---
